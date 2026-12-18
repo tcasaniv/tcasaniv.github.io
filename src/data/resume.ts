@@ -282,6 +282,17 @@ export const RESUME = {
       featured: true
     },
     {
+      title: "APT-Tx CLI — Codificador NOAA APT por Línea de Comandos",
+      slug: "apt-tx-cli",
+      description: "Versión de línea de comandos de APT-Tx en Python para codificar imágenes al formato estándar NOAA APT (Automatic Picture Transmission) y generar señales listas para transmisión SDR.",
+      technologies: "Python, CLI, NOAA APT, SDR",
+      links: {
+        github: "https://github.com/tcasaniv/APT-Tx-cli",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
       title: "Planificador y Gestor de Horarios Universitario",
       slug: "planificador-gestor-horarios-universitario",
       description: "Aplicación web para la gestión completa de horarios de una escuela profesional. Permite visualizar la planificación por ambientes (aulas, laboratorios), cursos, docentes y secciones, evitando conflictos y optimizando el uso de recursos.",
