@@ -1,5 +1,5 @@
 export const SITE_TITLE = 'Terry Joel Casani Valencia';
-export const SITE_DESCRIPTION = 'Laboratorista de Ingeniería en Telecomunicaciones';
+export const SITE_DESCRIPTION = 'Ingeniero en Telecomunicaciones';
 
 export const SOCIAL_LINKS = {
   email: 'mailto:tcasaniv@gmail.com',
@@ -8,7 +8,7 @@ export const SOCIAL_LINKS = {
 };
 
 export const RESUME = {
-  summary: "Bachiller en Ingeniería en Telecomunicaciones con experiencia en la organización, operación y mantenimiento de laboratorios de telecomunicaciones. Especializado en comunicaciones satelitales, manejo y configuración de equipos de laboratorio, y tecnologías de Radio Definida por Software (SDR). Competente en programación y automatización de procesos, con una formación continua en tecnologías emergentes.",
+  summary: "Ingeniero en Telecomunicaciones y estudiante de Maestría en Ciencias: Informática, con experiencia en la organización, operación y mantenimiento de laboratorios de telecomunicaciones. Especializado en comunicaciones satelitales, procesamiento digital de señales (DSP), desarrollo de software en Rust y tecnologías de Radio Definida por Software (SDR).",
   experience: [
     {
       company: "Universidad Nacional de San Agustín de Arequipa",
@@ -53,8 +53,8 @@ export const RESUME = {
     },
     {
       institution: "Universidad Nacional de San Agustín de Arequipa",
-      degree: "Bachiller en Ingeniería En Telecomunicaciones",
-      period: "2019 - 2024"
+      degree: "Ingeniero en Telecomunicaciones (Título Profesional)",
+      period: "2019 - 2026"
     },
     {
       institution: "Instituto Educación Superior Tecnológico Público 'Pedro P. Díaz'",
@@ -73,7 +73,7 @@ export const RESUME = {
     },
     {
       category: "Programación",
-      items: "Python (Pandas, OpenCV, Flet), C, C++ (Arduino), HTML, CSS, Javascript, Node.js, Astro, Flet."
+      items: "Rust (egui/eframe, DSP/SDR), Python (Pandas, OpenCV, Flet), TypeScript, C, C++ (Arduino), HTML, CSS, JavaScript, Node.js, Astro."
     },
     {
       category: "Sistemas Operativos",
@@ -90,12 +90,68 @@ export const RESUME = {
   ],
   projects: [
     {
+      title: "Signals SDR — Suite de Generación, Modulación y Transmisión RF",
+      slug: "signals-sdr",
+      description: "Suite y entorno gráfico de generación, modulación, simulación de canal físico (AWGN, fading, Doppler) y transmisión de señales de radiofrecuencia (RF) y satelitales en tiempo real, desarrollada en Rust con egui y eframe.",
+      technologies: "Rust, egui, eframe, SDR, DSP",
+      links: {
+        github: "https://github.com/tcasaniv/signals-sdr",
+      },
+      date: "2026",
+      featured: true
+    },
+    {
+      title: "Ecosistema de Crates Rust para SDR y DSP (crates.io)",
+      slug: "ecosistema-crates-rust-sdr",
+      description: "Colección de 12 crates de alto rendimiento publicados en crates.io para procesamiento de señales, modulación analógica/digital (AM, FM, ASK, CW, FSK, PSK), codificación satelital (NOAA APT, Meteor-M LRPT, SSTV), simulación de canales RF y manejo de archivos I/Q.",
+      technologies: "Rust, crates.io, DSP, SDR, Satélites",
+      links: {
+        website: "https://crates.io/users/tcasaniv",
+        github: "https://github.com/tcasaniv/iq-files",
+      },
+      date: "2026",
+      featured: true
+    },
+    {
+      title: "USRP Manager — CLI Interactiva para Equipos Ettus USRP",
+      slug: "usrp-manager",
+      description: "Herramienta CLI interactiva desarrollada en Rust para gestionar, diagnosticar y configurar dispositivos SDR Ettus Research USRP.",
+      technologies: "Rust, CLI, USRP, SDR",
+      links: {
+        github: "https://github.com/tcasaniv/usrp-manager",
+      },
+      date: "2026",
+      featured: true
+    },
+    {
+      title: "StockReserv — Sistema de Reservas de Equipos Informáticos",
+      slug: "stockreserv",
+      description: "Sistema web para la gestión de inventario y reserva de equipos informáticos y de laboratorio.",
+      technologies: "TypeScript, Web",
+      links: {
+        github: "https://github.com/tcasaniv/StockReserv",
+      },
+      date: "2026",
+      featured: true
+    },
+    {
+      title: "NiceLIMS — Sistema de Gestión de Información de Laboratorio",
+      slug: "nicelims",
+      description: "Sistema de Gestión de la Información de Laboratorio (LIMS) orientado al control de muestras, equipos y flujos de trabajo.",
+      technologies: "TypeScript, Web",
+      links: {
+        github: "https://github.com/tcasaniv/nicelims",
+      },
+      date: "2026",
+      featured: true
+    },
+    {
       title: "Tesis: Sistema de Transmisión de Imágenes APT con SDR (APT-Tx)",
       slug: "sistema-transmision-imagenes-apt-sdr",
       description: "Diseño e implementación de un software que simula pases de satélites meteorológicos NOAA. El sistema toma dos imágenes, las codifica al formato estándar APT (Automatic Picture Transmission), modula la señal de audio resultante en FM usando GNU Radio y la transmite a través de un dispositivo SDR (hackRF, bladeRF, USRP).",
       technologies: "Python, Flet, GNU Radio, SDR, Procesamiento de Señales",
       links: {
-        github: "https://github.com/tcasaniv",
+        github: "https://github.com/tcasaniv/APT-Tx",
       },
       // mainImage: "/images/projects/Placeholder.svg",
       // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],

@@ -4,5 +4,5 @@
 export const BRAND = "Terry Casani";
 export const SITE_TITLE = "Terry Joel Casani Valencia";
 export const SITE_URL = "https://tcasaniv.github.io/";
-export const SITE_DESCRIPTION = "Laboratorista de Ingeniería en Telecomunicaciones";
+export const SITE_DESCRIPTION = "Ingeniero en Telecomunicaciones";
 export const PAGINATION_POSTS_PER_PAGE = 5;
