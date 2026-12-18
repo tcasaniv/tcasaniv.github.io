@@ -103,7 +103,7 @@ export const RESUME = {
     {
       title: "Ecosistema de Crates Rust para SDR y DSP (crates.io)",
       slug: "ecosistema-crates-rust-sdr",
-      description: "Colección de 12 crates de alto rendimiento publicados en crates.io para procesamiento de señales, modulación analógica/digital (AM, FM, ASK, CW, FSK, PSK), codificación satelital (NOAA APT, Meteor-M LRPT, SSTV), simulación de canales RF y manejo de archivos I/Q.",
+      description: "Colección creciente de crates de alto rendimiento publicados en crates.io para procesamiento de señales, modulación analógica/digital (AM, FM, ASK, CW, FSK, PSK), codificación satelital (NOAA APT, Meteor-M LRPT, SSTV), simulación de canales RF y manejo de archivos I/Q.",
       technologies: "Rust, crates.io, DSP, SDR, Satélites",
       links: {
         website: "https://crates.io/users/tcasaniv",
@@ -119,17 +119,6 @@ export const RESUME = {
       technologies: "Rust, CLI, USRP, SDR",
       links: {
         github: "https://github.com/tcasaniv/usrp-manager",
-      },
-      date: "2026",
-      featured: true
-    },
-    {
-      title: "StockReserv — Sistema de Reservas de Equipos Informáticos",
-      slug: "stockreserv",
-      description: "Sistema web para la gestión de inventario y reserva de equipos informáticos y de laboratorio.",
-      technologies: "TypeScript, Web",
-      links: {
-        github: "https://github.com/tcasaniv/StockReserv",
       },
       date: "2026",
       featured: true
