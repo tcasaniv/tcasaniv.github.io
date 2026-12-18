@@ -11,13 +11,13 @@ export const RESUME = {
   summary: "Ingeniero en Telecomunicaciones y estudiante de Maestría en Ciencias: Informática, con experiencia en la organización, operación y mantenimiento de laboratorios de telecomunicaciones. Especializado en comunicaciones satelitales, procesamiento digital de señales (DSP), desarrollo de software en Rust y tecnologías de Radio Definida por Software (SDR).",
   experience: [
     {
-      company: "Universidad Nacional de San Agustín de Arequipa",
+      company: "Universidad Nacional de San Agustín de Arequipa (EPIT)",
       role: "Laboratorista en Ingeniería en Telecomunicaciones",
       period: "Feb 2024 - Actualidad",
       description: [
-        "Gestión integral de laboratorios: mantenimiento, calibración y actualización de equipos técnicos.",
-        "Asesoramiento técnico a docentes y estudiantes en el manejo de equipos como USRP, BladeRF, RTL-SDR y VNA.",
-        "Desarrollo de simulaciones en MATLAB, GNU Radio y Python para aplicaciones educativas."
+        "Gestión integral, mantenimiento y puesta a punto de laboratorios especializados: equipos SDR (RTL-SDR, bladeRF, HackRF, USRP), instrumentación Rohde & Schwarz (VNA, analizador de espectros, osciloscopios), LibreVNA, módulos Lucas-Nülle (antenas y líneas de microcinta), entrenadores Infinit Technologies (Satellite, Waveguide y Antenna Trainer), routers (Huawei, Cisco, MikroTik), switches (Cisco, Huawei), Raspberry Pi y estaciones Windows, Linux (Ubuntu/Fedora/Linux Lite) y macOS.",
+        "Preparación, soporte y participación directa en el desarrollo de prácticas de laboratorio, brindando asesoramiento técnico a docentes y estudiantes en el manejo de equipamiento RF, de redes y de comunicaciones.",
+        "Asesoramiento en proyectos de cursos avanzados (4.º y 5.º año): recepción satelital (NOAA, Meteor, GOES), redes celulares privadas/BTS con SDR (OpenBTS, OpenLain5G para 2G/4G/5G), posicionamiento interno por WiFi/RSSI, transmisores AM/FM/NFM/BPSK/QPSK con GNU Radio/MATLAB/Python y proyectos IoT."
       ]
     },
     {
