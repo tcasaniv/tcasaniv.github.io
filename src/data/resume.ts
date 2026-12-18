@@ -120,6 +120,7 @@ export const RESUME = {
       technologies: "Rust, Satélites, NOAA APT, SDR, crates.io",
       links: {
         website: "https://crates.io/crates/apt-encoder",
+        github: "https://github.com/tcasaniv/apt-encoder-rs",
       },
       date: "2026",
       featured: false
@@ -131,6 +132,7 @@ export const RESUME = {
       technologies: "Rust, Satélites, LRPT, OQPSK, crates.io",
       links: {
         website: "https://crates.io/crates/lrpt-encoder",
+        github: "https://github.com/tcasaniv/lrpt-encoder-rs",
       },
       date: "2026",
       featured: false
@@ -142,6 +144,7 @@ export const RESUME = {
       technologies: "Rust, SSTV, DSP, crates.io",
       links: {
         website: "https://crates.io/crates/sstv-encoder",
+        github: "https://github.com/tcasaniv/sstv-encoder-rs",
       },
       date: "2026",
       featured: false
@@ -153,6 +156,7 @@ export const RESUME = {
       technologies: "Rust, RF, DSP, SDR, crates.io",
       links: {
         website: "https://crates.io/crates/rf-channels",
+        github: "https://github.com/tcasaniv/rf-channels-rs",
       },
       date: "2026",
       featured: false
@@ -164,6 +168,7 @@ export const RESUME = {
       technologies: "Rust, DSP, SDR, crates.io",
       links: {
         website: "https://crates.io/crates/signal-generator",
+        github: "https://github.com/tcasaniv/signal-generator-rs",
       },
       date: "2026",
       featured: false
@@ -175,6 +180,7 @@ export const RESUME = {
       technologies: "Rust, AM, SDR, DSP, crates.io",
       links: {
         website: "https://crates.io/crates/am-modulator",
+        github: "https://github.com/tcasaniv/am-modulator-rs",
       },
       date: "2026",
       featured: false
@@ -186,6 +192,7 @@ export const RESUME = {
       technologies: "Rust, FM, SDR, DSP, crates.io",
       links: {
         website: "https://crates.io/crates/fm-modulator",
+        github: "https://github.com/tcasaniv/fm-modulator-rs",
       },
       date: "2026",
       featured: false
@@ -197,6 +204,7 @@ export const RESUME = {
       technologies: "Rust, ASK, OOK, SDR, crates.io",
       links: {
         website: "https://crates.io/crates/ask-modulator",
+        github: "https://github.com/tcasaniv/ask-modulator-rs",
       },
       date: "2026",
       featured: false
@@ -208,6 +216,7 @@ export const RESUME = {
       technologies: "Rust, CW, Morse, SDR, crates.io",
       links: {
         website: "https://crates.io/crates/cw-modulator",
+        github: "https://github.com/tcasaniv/cw-modulator-rs",
       },
       date: "2026",
       featured: false
@@ -219,6 +228,7 @@ export const RESUME = {
       technologies: "Rust, FSK, CPFSK, SDR, crates.io",
       links: {
         website: "https://crates.io/crates/fsk-modulator",
+        github: "https://github.com/tcasaniv/fsk-modulator-rs",
       },
       date: "2026",
       featured: false
@@ -230,6 +240,7 @@ export const RESUME = {
       technologies: "Rust, BPSK, QPSK, SDR, crates.io",
       links: {
         website: "https://crates.io/crates/psk-modulator",
+        github: "https://github.com/tcasaniv/psk-modulator-rs",
       },
       date: "2026",
       featured: false
