@@ -53,8 +53,13 @@ export const RESUME = {
     },
     {
       institution: "Universidad Nacional de San Agustín de Arequipa",
-      degree: "Ingeniero en Telecomunicaciones (Título Profesional)",
-      period: "2019 - 2026"
+      degree: "Título Profesional de Ingeniero en Telecomunicaciones",
+      period: "2026"
+    },
+    {
+      institution: "Universidad Nacional de San Agustín de Arequipa",
+      degree: "Bachiller en Ingeniería en Telecomunicaciones",
+      period: "2019 - 2023 (Grado 2024)"
     },
     {
       institution: "Instituto Educación Superior Tecnológico Público 'Pedro P. Díaz'",
