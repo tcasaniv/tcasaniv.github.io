@@ -108,6 +108,128 @@ export const RESUME = {
       featured: true
     },
     {
+      title: "USRP Manager — CLI Interactiva para Equipos Ettus USRP",
+      slug: "usrp-manager",
+      description: "Herramienta CLI interactiva desarrollada en Rust para gestionar, diagnosticar y configurar dispositivos SDR Ettus Research USRP.",
+      technologies: "Rust, CLI, USRP, SDR",
+      links: {
+        github: "https://github.com/tcasaniv/usrp-manager",
+      },
+      date: "2026",
+      featured: true
+    },
+    {
+      title: "NiceLIMS — Sistema de Gestión de Información de Laboratorio",
+      slug: "nicelims",
+      description: "Sistema de Gestión de la Información de Laboratorio (LIMS) orientado al control de muestras, equipos y flujos de trabajo.",
+      technologies: "TypeScript, Web",
+      links: {
+        github: "https://github.com/tcasaniv/nicelims",
+      },
+      mainImage: "/images/projects/nicelims.jpeg",
+      date: "2026",
+      featured: true
+    },
+    {
+      title: "Tesis: Sistema de Transmisión de Imágenes APT con SDR (APT-Tx)",
+      slug: "sistema-transmision-imagenes-apt-sdr",
+      description: "Diseño e implementación de un software que simula pases de satélites meteorológicos NOAA. El sistema toma dos imágenes, las codifica al formato estándar APT (Automatic Picture Transmission), modula la señal de audio resultante en FM usando GNU Radio y la transmite a través de un dispositivo SDR (hackRF, bladeRF, USRP).",
+      technologies: "Python, Flet, GNU Radio, SDR, Procesamiento de Señales",
+      links: {
+        website: "https://tcasaniv.github.io/apt-tx-web/",
+        github: "https://github.com/tcasaniv/APT-Tx",
+      },
+      mainImage: "/images/projects/apt-tx.jpeg",
+      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
+      date: "2025",
+      featured: true
+    },
+    {
+      title: "Planificador de Planes de Estudio",
+      slug: "planificador-planes-estudio",
+      description: "Herramienta web para la visualización y gestión de planes de estudio universitarios. Utilizada para organizar los planes de estudio y sumillas del Programa de Estudios 2025 de Ingeniería en Telecomunicaciones (UNSA) y de Ingeniería Biomédica (UNSA). Genera la malla curricular en diagrama de flujo, muestra sumillas, créditos y pre-requisitos.",
+      technologies: "TypeScript, React, HTML, CSS, JSON",
+      links: {
+        website: "https://tcasaniv.github.io/Curriculum-Planner-Pro/",
+        github: "https://github.com/tcasaniv/Curriculum-Planner-Pro"
+      },
+      mainImage: "/images/projects/curriculum-planner-pro.jpeg",
+      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
+      gallery: [],
+      date: "2026",
+      featured: true
+    },
+    {
+      title: "APT-Tx CLI — Codificador NOAA APT por Línea de Comandos",
+      slug: "apt-tx-cli",
+      description: "Versión de línea de comandos de APT-Tx en Python para codificar imágenes al formato estándar NOAA APT (Automatic Picture Transmission) y generar señales listas para transmisión SDR.",
+      technologies: "Python, CLI, NOAA APT, SDR",
+      links: {
+        github: "https://github.com/tcasaniv/APT-Tx-cli",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "Planificador y Gestor de Horarios Universitario",
+      slug: "planificador-gestor-horarios-universitario",
+      description: "Aplicación web para la gestión completa de horarios de una escuela profesional. Permite visualizar la planificación por ambientes (aulas, laboratorios), cursos, docentes y secciones, evitando conflictos y optimizando el uso de recursos.",
+      technologies: "React, HTML, CSS, JS, JSON",
+      links: {
+         website: "https://tcasaniv.github.io/generador-de-horarios/",
+         github: "https://github.com/tcasaniv/generador-de-horarios"
+      },
+      // mainImage: "/images/projects/Placeholder.svg",
+      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
+      date: "2025",
+      featured: false
+    },
+    {
+      title: "Make a Session, Please!",
+      slug: "make-a-session-please",
+      description: "Paǵina web estática en Astro para generar una sesión de aprendizaje lista para imprimir o guardar en PDF desde Markdown.",
+      technologies: "Astro.js, HTML, CSS, JS, Markdown",
+      links: {
+        website: "https://tcasaniv.github.io/make-a-session-please/",
+        github: "https://github.com/tcasaniv/make-a-session-please"
+      },
+      mainImage: "/images/projects/make-a-session-please.jpeg",
+      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
+      gallery: [],
+      date: "2025",
+      featured: false
+    },
+    {
+      title: "Plataforma Virtual de Soporte Docente",
+      slug: "plataforma-virtual-soporte-docente",
+      description: "Plataforma virtual con foco en herramientas digitales de soporte para mejorar el desempeño docente. Basada en la metodología TPACK, abarca herramientas digitales desde la planificación hasta la evaluación del aprendizaje.",
+      technologies: "React, HTML, CSS, JS, JSON, Markdown, Pollinations AI",
+      links: {
+        website: "https://plataforma-docente.netlify.app/",
+        github: "https://github.com/tcasaniv/plataforma-docente"
+      },
+      // mainImage: "/images/projects/Placeholder.svg",
+      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
+      gallery: [],
+      date: "2025",
+      featured: false
+    },
+    {
+      title: "Comparador de Imágenes (Diff my image)",
+      slug: "comparador-imagenes-diff-image",
+      description: "Software que compara dos imágenes para determinar su similitud estructural utilizando algoritmos como SSIM (Índice de Similitud Estructural) o MSE (Error Cuadrático Medio). Como resultado, genera una tercera imagen que resalta visualmente las diferencias encontradas.",
+      technologies: "Python, OpenCV, Scikit-image, Flet",
+      links: {
+        website: "https://tcasaniv.github.io/diff-my-image-web/",
+        github: "https://github.com/tcasaniv/Diff-my-image"
+      },
+      // mainImage: "/images/projects/Placeholder.svg",
+      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
+      gallery: [],
+      date: "2025",
+      featured: false
+    },
+    {
       title: "iq-files — Lectura y Escritura de Archivos I/Q en Rust",
       slug: "iq-files",
       description: "Crate en Rust de alto rendimiento para lectura, escritura, normalización y conversión de archivos de señales I/Q complejas en formatos SDR (SC16 Q11, SC16 Full, Float32, Int8, WAV, CSV).",
@@ -249,128 +371,6 @@ export const RESUME = {
         github: "https://github.com/tcasaniv/psk-modulator-rs",
       },
       date: "2026",
-      featured: false
-    },
-    {
-      title: "USRP Manager — CLI Interactiva para Equipos Ettus USRP",
-      slug: "usrp-manager",
-      description: "Herramienta CLI interactiva desarrollada en Rust para gestionar, diagnosticar y configurar dispositivos SDR Ettus Research USRP.",
-      technologies: "Rust, CLI, USRP, SDR",
-      links: {
-        github: "https://github.com/tcasaniv/usrp-manager",
-      },
-      date: "2026",
-      featured: true
-    },
-    {
-      title: "NiceLIMS — Sistema de Gestión de Información de Laboratorio",
-      slug: "nicelims",
-      description: "Sistema de Gestión de la Información de Laboratorio (LIMS) orientado al control de muestras, equipos y flujos de trabajo.",
-      technologies: "TypeScript, Web",
-      links: {
-        github: "https://github.com/tcasaniv/nicelims",
-      },
-      mainImage: "/images/projects/nicelims.jpeg",
-      date: "2026",
-      featured: true
-    },
-    {
-      title: "Tesis: Sistema de Transmisión de Imágenes APT con SDR (APT-Tx)",
-      slug: "sistema-transmision-imagenes-apt-sdr",
-      description: "Diseño e implementación de un software que simula pases de satélites meteorológicos NOAA. El sistema toma dos imágenes, las codifica al formato estándar APT (Automatic Picture Transmission), modula la señal de audio resultante en FM usando GNU Radio y la transmite a través de un dispositivo SDR (hackRF, bladeRF, USRP).",
-      technologies: "Python, Flet, GNU Radio, SDR, Procesamiento de Señales",
-      links: {
-        website: "https://tcasaniv.github.io/apt-tx-web/",
-        github: "https://github.com/tcasaniv/APT-Tx",
-      },
-      mainImage: "/images/projects/apt-tx.jpeg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
-      date: "2025",
-      featured: true
-    },
-    {
-      title: "APT-Tx CLI — Codificador NOAA APT por Línea de Comandos",
-      slug: "apt-tx-cli",
-      description: "Versión de línea de comandos de APT-Tx en Python para codificar imágenes al formato estándar NOAA APT (Automatic Picture Transmission) y generar señales listas para transmisión SDR.",
-      technologies: "Python, CLI, NOAA APT, SDR",
-      links: {
-        github: "https://github.com/tcasaniv/APT-Tx-cli",
-      },
-      date: "2026",
-      featured: false
-    },
-    {
-      title: "Planificador y Gestor de Horarios Universitario",
-      slug: "planificador-gestor-horarios-universitario",
-      description: "Aplicación web para la gestión completa de horarios de una escuela profesional. Permite visualizar la planificación por ambientes (aulas, laboratorios), cursos, docentes y secciones, evitando conflictos y optimizando el uso de recursos.",
-      technologies: "React, HTML, CSS, JS, JSON",
-      links: {
-         website: "https://tcasaniv.github.io/generador-de-horarios/",
-         github: "https://github.com/tcasaniv/generador-de-horarios"
-      },
-      // mainImage: "/images/projects/Placeholder.svg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
-      date: "2025",
-      featured: false
-    },
-    {
-      title: "Planificador de Planes de Estudio",
-      slug: "planificador-planes-estudio",
-      description: "Herramienta web para la visualización y gestión de planes de estudio universitarios. Utilizada para organizar los planes de estudio y sumillas del Programa de Estudios 2025 de Ingeniería en Telecomunicaciones (UNSA) y de Ingeniería Biomédica (UNSA). Genera la malla curricular en diagrama de flujo, muestra sumillas, créditos y pre-requisitos.",
-      technologies: "TypeScript, React, HTML, CSS, JSON",
-      links: {
-        website: "https://tcasaniv.github.io/Curriculum-Planner-Pro/",
-        github: "https://github.com/tcasaniv/Curriculum-Planner-Pro"
-      },
-      mainImage: "/images/projects/curriculum-planner-pro.jpeg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
-      gallery: [],
-      date: "2026",
-      featured: true
-    },
-    {
-      title: "Make a Session, Please!",
-      slug: "make-a-session-please",
-      description: "Paǵina web estática en Astro para generar una sesión de aprendizaje lista para imprimir o guardar en PDF desde Markdown.",
-      technologies: "Astro.js, HTML, CSS, JS, Markdown",
-      links: {
-        website: "https://tcasaniv.github.io/make-a-session-please/",
-        github: "https://github.com/tcasaniv/make-a-session-please"
-      },
-      mainImage: "/images/projects/make-a-session-please.jpeg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
-      gallery: [],
-      date: "2025",
-      featured: false
-    },
-    {
-      title: "Plataforma Virtual de Soporte Docente",
-      slug: "plataforma-virtual-soporte-docente",
-      description: "Plataforma virtual con foco en herramientas digitales de soporte para mejorar el desempeño docente. Basada en la metodología TPACK, abarca herramientas digitales desde la planificación hasta la evaluación del aprendizaje.",
-      technologies: "React, HTML, CSS, JS, JSON, Markdown, Pollinations AI",
-      links: {
-        website: "https://plataforma-docente.netlify.app/",
-        github: "https://github.com/tcasaniv/plataforma-docente"
-      },
-      // mainImage: "/images/projects/Placeholder.svg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
-      gallery: [],
-      date: "2025",
-      featured: false
-    },
-    {
-      title: "Comparador de Imágenes (Diff my image)",
-      slug: "comparador-imagenes-diff-image",
-      description: "Software que compara dos imágenes para determinar su similitud estructural utilizando algoritmos como SSIM (Índice de Similitud Estructural) o MSE (Error Cuadrático Medio). Como resultado, genera una tercera imagen que resalta visualmente las diferencias encontradas.",
-      technologies: "Python, OpenCV, Scikit-image, Flet",
-      links: {
-        website: "https://tcasaniv.github.io/diff-my-image-web/",
-        github: "https://github.com/tcasaniv/Diff-my-image"
-      },
-      // mainImage: "/images/projects/Placeholder.svg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
-      gallery: [],
-      date: "2025",
       featured: false
     }
   ]
