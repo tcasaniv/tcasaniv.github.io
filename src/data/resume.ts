@@ -304,13 +304,13 @@ export const RESUME = {
       // mainImage: "/images/projects/Placeholder.svg",
       // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
       date: "2025",
-      featured: true
+      featured: false
     },
     {
       title: "Planificador de Planes de Estudio",
       slug: "planificador-planes-estudio",
-      description: "Herramienta web para la visualización y gestión de planes de estudio universitarios. Genera la malla curricular en formato de diagrama de flujo, muestra las sumillas (resumen y temario) y detalla la información de cada asignatura, como créditos y pre-requisitos.",
-      technologies: "React, HTML, CSS, JS, JSON",
+      description: "Herramienta web para la visualización y gestión de planes de estudio universitarios. Utilizada para organizar los planes de estudio y sumillas del Programa de Estudios 2025 de Ingeniería en Telecomunicaciones (UNSA) y de Ingeniería Biomédica (UNSA). Genera la malla curricular en diagrama de flujo, muestra sumillas, créditos y pre-requisitos.",
+      technologies: "TypeScript, React, HTML, CSS, JSON",
       links: {
         website: "https://tcasaniv.github.io/Curriculum-Planner-Pro/",
         github: "https://github.com/tcasaniv/Curriculum-Planner-Pro"
@@ -318,7 +318,7 @@ export const RESUME = {
       // mainImage: "/images/projects/Placeholder.svg",
       // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
       gallery: [],
-      date: "2024",
+      date: "2026",
       featured: true
     },
     {
@@ -334,7 +334,7 @@ export const RESUME = {
       // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
       gallery: [],
       date: "2025",
-      featured: true
+      featured: false
     },
     {
       title: "Plataforma Virtual de Soporte Docente",
@@ -349,7 +349,7 @@ export const RESUME = {
       // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
       gallery: [],
       date: "2025",
-      featured: true
+      featured: false
     },
     {
       title: "Comparador de Imágenes (Diff my image)",
