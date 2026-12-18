@@ -101,16 +101,137 @@ export const RESUME = {
       featured: true
     },
     {
-      title: "Ecosistema de Crates Rust para SDR y DSP (crates.io)",
-      slug: "ecosistema-crates-rust-sdr",
-      description: "Colección creciente de crates de alto rendimiento publicados en crates.io para procesamiento de señales, modulación analógica/digital (AM, FM, ASK, CW, FSK, PSK), codificación satelital (NOAA APT, Meteor-M LRPT, SSTV), simulación de canales RF y manejo de archivos I/Q.",
-      technologies: "Rust, crates.io, DSP, SDR, Satélites",
+      title: "iq-files — Lectura y Escritura de Archivos I/Q en Rust",
+      slug: "iq-files",
+      description: "Crate en Rust de alto rendimiento para lectura, escritura, normalización y conversión de archivos de señales I/Q complejas en formatos SDR (SC16 Q11, SC16 Full, Float32, Int8, WAV, CSV).",
+      technologies: "Rust, SDR, DSP, crates.io",
       links: {
-        website: "https://crates.io/users/tcasaniv",
+        website: "https://crates.io/crates/iq-files",
         github: "https://github.com/tcasaniv/iq-files",
       },
       date: "2026",
-      featured: true
+      featured: false
+    },
+    {
+      title: "apt-encoder — Codificador NOAA APT en Rust",
+      slug: "apt-encoder",
+      description: "Codificador NOAA APT (Automatic Picture Transmission), modulador de audio AM y sintetizador I/Q FM de alto rendimiento en Rust.",
+      technologies: "Rust, Satélites, NOAA APT, SDR, crates.io",
+      links: {
+        website: "https://crates.io/crates/apt-encoder",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "lrpt-encoder — Codificador Meteor-M N2-4 LRPT en Rust",
+      slug: "lrpt-encoder",
+      description: "Crate en Rust para codificar imágenes en señales digitales Meteor-M N2-4 LRPT (Low Rate Picture Transmission) y banda base OQPSK I/Q.",
+      technologies: "Rust, Satélites, LRPT, OQPSK, crates.io",
+      links: {
+        website: "https://crates.io/crates/lrpt-encoder",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "sstv-encoder — Codificador SSTV en Rust",
+      slug: "sstv-encoder",
+      description: "Codificador SSTV (Slow Scan Television), procesador de imágenes y modulador de audio de alto rendimiento en Rust.",
+      technologies: "Rust, SSTV, DSP, crates.io",
+      links: {
+        website: "https://crates.io/crates/sstv-encoder",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "rf-channels — Simulación de Canales RF en Rust",
+      slug: "rf-channels",
+      description: "Modelos de simulación y degradación de canales de radiofrecuencia (AWGN, desvanecimiento multitrayecto, desplazamiento Doppler y ruido de fase) para SDR.",
+      technologies: "Rust, RF, DSP, SDR, crates.io",
+      links: {
+        website: "https://crates.io/crates/rf-channels",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "signal-generator — Generador Sintético de Señales en Rust",
+      slug: "signal-generator",
+      description: "Generador de señales y formas de onda sintéticas (seno, cuadrada, triangular, diente de sierra, chirp y ruido) para DSP de audio y SDR.",
+      technologies: "Rust, DSP, SDR, crates.io",
+      links: {
+        website: "https://crates.io/crates/signal-generator",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "am-modulator — Modulador AM en Rust",
+      slug: "am-modulator",
+      description: "Modulador AM de alto rendimiento en Rust para codificar audio WAV y MP3 a banda base I/Q y señales portadoras RF para SDR.",
+      technologies: "Rust, AM, SDR, DSP, crates.io",
+      links: {
+        website: "https://crates.io/crates/am-modulator",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "fm-modulator — Modulador FM en Rust",
+      slug: "fm-modulator",
+      description: "Modulador FM de alto rendimiento en Rust para codificar audio WAV y MP3 a señales banda base I/Q para SDR.",
+      technologies: "Rust, FM, SDR, DSP, crates.io",
+      links: {
+        website: "https://crates.io/crates/fm-modulator",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "ask-modulator — Modulador Digital ASK/OOK en Rust",
+      slug: "ask-modulator",
+      description: "Modulador digital banda base I/Q para Amplitude Shift Keying (ASK) y On-Off Keying (OOK) en Rust para SDR.",
+      technologies: "Rust, ASK, OOK, SDR, crates.io",
+      links: {
+        website: "https://crates.io/crates/ask-modulator",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "cw-modulator — Generador y Modulador CW (Morse) en Rust",
+      slug: "cw-modulator",
+      description: "Generador de código Morse internacional (CW) y modulador banda base I/Q con envolvente raised-cosine anti-clic en Rust para SDR.",
+      technologies: "Rust, CW, Morse, SDR, crates.io",
+      links: {
+        website: "https://crates.io/crates/cw-modulator",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "fsk-modulator — Modulador Digital FSK/CPFSK en Rust",
+      slug: "fsk-modulator",
+      description: "Modulador digital banda base I/Q para Frequency Shift Keying (FSK) y CPFSK de alto rendimiento en Rust para SDR.",
+      technologies: "Rust, FSK, CPFSK, SDR, crates.io",
+      links: {
+        website: "https://crates.io/crates/fsk-modulator",
+      },
+      date: "2026",
+      featured: false
+    },
+    {
+      title: "psk-modulator — Modulador Digital BPSK/QPSK en Rust",
+      slug: "psk-modulator",
+      description: "Modulador digital banda base I/Q para Phase Shift Keying (BPSK, QPSK) con conformado de pulso Root-Raised Cosine (RRC) en Rust para SDR.",
+      technologies: "Rust, BPSK, QPSK, SDR, crates.io",
+      links: {
+        website: "https://crates.io/crates/psk-modulator",
+      },
+      date: "2026",
+      featured: false
     },
     {
       title: "USRP Manager — CLI Interactiva para Equipos Ettus USRP",
