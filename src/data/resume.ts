@@ -15,9 +15,10 @@ export const RESUME = {
       role: "Laboratorista en Ingeniería en Telecomunicaciones",
       period: "Feb 2024 - Actualidad",
       description: [
-        "Gestión integral, mantenimiento y puesta a punto de laboratorios especializados: equipos SDR (RTL-SDR, bladeRF, HackRF, USRP), instrumentación Rohde & Schwarz (VNA, analizador de espectros, osciloscopios), LibreVNA, módulos Lucas-Nülle (antenas y líneas de microcinta), entrenadores Infinit Technologies (Satellite, Waveguide y Antenna Trainer), routers (Huawei, Cisco, MikroTik), switches (Cisco, Huawei), Raspberry Pi y estaciones Windows, Linux (Ubuntu/Fedora/Linux Lite) y macOS.",
-        "Preparación, soporte y participación directa en el desarrollo de prácticas de laboratorio, brindando asesoramiento técnico a docentes y estudiantes en el manejo de equipamiento RF, de redes y de comunicaciones.",
-        "Asesoramiento en proyectos de cursos avanzados (4.º y 5.º año): recepción satelital (NOAA, Meteor, GOES), redes celulares privadas/BTS con SDR (OpenBTS, OpenLain5G para 2G/4G/5G), posicionamiento interno por WiFi/RSSI, transmisores AM/FM/NFM/BPSK/QPSK con GNU Radio/MATLAB/Python y proyectos IoT."
+        "Gestión, mantenimiento y calibración de laboratorios especializados con equipos SDR (RTL-SDR, bladeRF, HackRF, USRP) e instrumentación Rohde & Schwarz (VNA, analizador de espectros, osciloscopios) y LibreVNA.",
+        "Operación y soporte de entrenadores de antenas/microondas (Lucas-Nülle, Infinit Technologies), routers (Huawei, Cisco, MikroTik), switches (Cisco, Huawei), Raspberry Pi y estaciones Windows, Linux (Ubuntu, Fedora, Linux Lite) y macOS.",
+        "Preparación y participación directa en prácticas de laboratorio, asesorando a docentes y estudiantes en el uso de equipamiento RF y de comunicaciones.",
+        "Asesoramiento en proyectos avanzados (4.º y 5.º año): recepción satelital (NOAA, Meteor, GOES), redes celulares privadas/BTS con SDR (OpenBTS, OpenLain5G para 2G/4G/5G), posicionamiento WiFi/RSSI, transmisores AM/FM/NFM/BPSK/QPSK (GNU Radio, MATLAB, Python) e IoT."
       ]
     },
     {
@@ -81,12 +82,16 @@ export const RESUME = {
       items: "Rust (egui/eframe, DSP/SDR), Python (Pandas, OpenCV, Flet), TypeScript, C, C++ (Arduino), HTML, CSS, JavaScript, Node.js, Astro."
     },
     {
-      category: "Sistemas Operativos",
-      items: "Administración y uso eficiente de Linux, macOS y Windows."
+      category: "Instrumentación RF y Redes",
+      items: "Rohde & Schwarz (VNA, Analizador de Espectros, Osciloscopios), LibreVNA, Lucas-Nülle, Infinit Technologies, Routers y Switches (Cisco, Huawei, MikroTik)."
     },
     {
-      category: "Proyectos IoT",
-      items: "Implementación con Arduino, sensores y actuadores."
+      category: "Sistemas Operativos",
+      items: "Administración y uso eficiente de Linux (Ubuntu, Fedora, Linux Lite), macOS y Windows 10/11."
+    },
+    {
+      category: "Proyectos IoT y Embebidos",
+      items: "Implementación con Raspberry Pi, Arduino, ESP8266, sensores y actuadores."
     },
     {
       category: "Ofimática y Documentación",
