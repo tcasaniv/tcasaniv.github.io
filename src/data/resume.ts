@@ -98,6 +98,7 @@ export const RESUME = {
         website: "https://tcasaniv.github.io/signals-sdr/",
         github: "https://github.com/tcasaniv/signals-sdr",
       },
+      mainImage: "/images/projects/signals-sdr.png",
       date: "2026",
       featured: true
     },
@@ -264,6 +265,7 @@ export const RESUME = {
       links: {
         github: "https://github.com/tcasaniv/nicelims",
       },
+      mainImage: "/images/projects/nicelims.png",
       date: "2026",
       featured: true
     },
@@ -276,7 +278,7 @@ export const RESUME = {
         website: "https://tcasaniv.github.io/apt-tx-web/",
         github: "https://github.com/tcasaniv/APT-Tx",
       },
-      // mainImage: "/images/projects/Placeholder.svg",
+      mainImage: "/images/projects/apt-tx.png",
       // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
       date: "2025",
       featured: true
@@ -315,7 +317,7 @@ export const RESUME = {
         website: "https://tcasaniv.github.io/Curriculum-Planner-Pro/",
         github: "https://github.com/tcasaniv/Curriculum-Planner-Pro"
       },
-      // mainImage: "/images/projects/Placeholder.svg",
+      mainImage: "/images/projects/curriculum-planner-pro.png",
       // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
       gallery: [],
       date: "2026",
@@ -330,7 +332,7 @@ export const RESUME = {
         website: "https://tcasaniv.github.io/make-a-session-please/",
         github: "https://github.com/tcasaniv/make-a-session-please"
       },
-      // mainImage: "/images/projects/Placeholder.svg",
+      mainImage: "/images/projects/make-a-session-please.png",
       // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
       gallery: [],
       date: "2025",
