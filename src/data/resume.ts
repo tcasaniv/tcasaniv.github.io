@@ -93,8 +93,9 @@ export const RESUME = {
       title: "Signals SDR — Suite de Generación, Modulación y Transmisión RF",
       slug: "signals-sdr",
       description: "Suite y entorno gráfico de generación, modulación, simulación de canal físico (AWGN, fading, Doppler) y transmisión de señales de radiofrecuencia (RF) y satelitales en tiempo real, desarrollada en Rust con egui y eframe.",
-      technologies: "Rust, egui, eframe, SDR, DSP",
+      technologies: "Rust, egui, eframe, WASM, SDR, DSP",
       links: {
+        website: "https://tcasaniv.github.io/signals-sdr/",
         github: "https://github.com/tcasaniv/signals-sdr",
       },
       date: "2026",
@@ -261,6 +262,7 @@ export const RESUME = {
       description: "Diseño e implementación de un software que simula pases de satélites meteorológicos NOAA. El sistema toma dos imágenes, las codifica al formato estándar APT (Automatic Picture Transmission), modula la señal de audio resultante en FM usando GNU Radio y la transmite a través de un dispositivo SDR (hackRF, bladeRF, USRP).",
       technologies: "Python, Flet, GNU Radio, SDR, Procesamiento de Señales",
       links: {
+        website: "https://tcasaniv.github.io/apt-tx-web/",
         github: "https://github.com/tcasaniv/APT-Tx",
       },
       // mainImage: "/images/projects/Placeholder.svg",
@@ -333,6 +335,7 @@ export const RESUME = {
       description: "Software que compara dos imágenes para determinar su similitud estructural utilizando algoritmos como SSIM (Índice de Similitud Estructural) o MSE (Error Cuadrático Medio). Como resultado, genera una tercera imagen que resalta visualmente las diferencias encontradas.",
       technologies: "Python, OpenCV, Scikit-image, Flet",
       links: {
+        website: "https://tcasaniv.github.io/diff-my-image-web/",
         github: "https://github.com/tcasaniv/Diff-my-image"
       },
       // mainImage: "/images/projects/Placeholder.svg",
