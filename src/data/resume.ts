@@ -204,7 +204,7 @@ export const RESUME = {
       date: "2025",
       featured: false
     },
-    {
+/*     {
       title: "Plataforma Virtual de Soporte Docente",
       slug: "plataforma-virtual-soporte-docente",
       description: "Plataforma virtual con foco en herramientas digitales de soporte para mejorar el desempeño docente. Basada en la metodología TPACK, abarca herramientas digitales desde la planificación hasta la evaluación del aprendizaje.",
@@ -218,7 +218,7 @@ export const RESUME = {
       gallery: [],
       date: "2025",
       featured: false
-    },
+    }, */
     {
       title: "Comparador de Imágenes (Diff my image)",
       slug: "comparador-imagenes-diff-image",
