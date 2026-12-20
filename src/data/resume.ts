@@ -13,7 +13,7 @@ export const RESUME = {
     {
       company: "Universidad Nacional de San Agustín de Arequipa (EPIT)",
       role: "Laboratorista en Ingeniería en Telecomunicaciones",
-      period: "Feb 2024 - Actualidad",
+      period: "Feb 2024 - Dic 2026",
       description: [
         "Gestión, mantenimiento y calibración de laboratorios especializados con equipos SDR (RTL-SDR, bladeRF, HackRF, USRP) e instrumentación Rohde & Schwarz (VNA, analizador de espectros, osciloscopios) y LibreVNA.",
         "Operación y soporte de entrenadores de antenas/microondas (Lucas-Nülle, Infinit Technologies), routers (Huawei, Cisco, MikroTik), switches (Cisco, Huawei), Raspberry Pi y estaciones Windows, Linux (Ubuntu, Fedora, Linux Lite) y macOS.",
@@ -131,15 +131,18 @@ export const RESUME = {
       featured: true
     },
     {
-      title: "NiceLIMS — Sistema de Gestión de Información de Laboratorio",
-      slug: "nicelims",
-      description: "Sistema de Gestión de la Información de Laboratorio (LIMS) orientado al control de muestras, equipos y flujos de trabajo.",
-      technologies: "TypeScript, Web",
+      title: "lain5g-manager — Gestor Interactivo de OpenLain5G",
+      slug: "lain5g-manager",
+      description: "CLI interactiva en Bash para instalar, desinstalar, reinstalar y administrar OpenLain5G en GNU/Linux, así como iniciar y detener escenarios 4G/5G. Incluye estado detallado y una guía educativa sobre redes móviles, Docker, SDR y seguridad RF.",
+      technologies: "Bash, GNU/Linux, Docker, OpenLain5G, 4G/5G, SDR",
       links: {
-        github: "https://github.com/tcasaniv/nicelims",
+        github: "https://github.com/tcasaniv/lain5g-manager",
       },
-      mainImage: "/images/projects/nicelims.jpeg",
-      date: "2026",
+      mainImage: "/images/projects/lain5g-manager-1.png",
+      gallery: [
+        "/images/projects/lain5g-manager-2.png",
+        "/images/projects/lain5g-manager-3.png",
+      ],
       featured: true
     },
     {
@@ -158,6 +161,7 @@ export const RESUME = {
         "/images/projects/epit-labs-4.png",
         "/images/projects/epit-labs-5.png",
       ],
+      date: "2026",
       featured: true
     },
     {
@@ -225,6 +229,18 @@ export const RESUME = {
       ],
       date: "2025",
       featured: false
+    },
+    {
+      title: "NiceLIMS — Sistema de Gestión de Información de Laboratorio",
+      slug: "nicelims",
+      description: "Sistema de Gestión de la Información de Laboratorio (LIMS) orientado al control de muestras, equipos y flujos de trabajo.",
+      technologies: "TypeScript, Web",
+      links: {
+        github: "https://github.com/tcasaniv/nicelims",
+      },
+      mainImage: "/images/projects/nicelims.jpeg",
+      date: "2025",
+      featured: true
     },
     {
       title: "Planificador y Gestor de Horarios Universitario",
