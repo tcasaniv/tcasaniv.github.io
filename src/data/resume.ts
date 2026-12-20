@@ -176,7 +176,17 @@ export const RESUME = {
         ],
       },
       mainImage: "/images/projects/apt-tx.jpeg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
+      gallery: [
+        "/images/projects/apt-tx-1.png",
+        "/images/projects/apt-tx-2.png",
+        "/images/projects/apt-tx-3.png",
+        "/images/projects/apt-tx-4.png",
+        "/images/projects/apt-tx-5.png",
+        "/images/projects/apt-tx-6.jpg",
+        "/images/projects/apt-tx-7.png",
+        "/images/projects/apt-tx-9.png",
+        "/images/projects/apt-tx-8.png",
+      ],
       date: "2025",
       featured: true
     },
