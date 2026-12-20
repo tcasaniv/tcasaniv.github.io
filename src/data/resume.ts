@@ -108,7 +108,8 @@ export const RESUME = {
         website: "https://tcasaniv.github.io/signals-sdr/",
         github: "https://github.com/tcasaniv/signals-sdr",
       },
-      mainImage: "/images/projects/signals-sdr.jpeg",
+      mainImage: "/images/projects/signals-sdr-1.png",
+      gallery: ["/images/projects/signals-sdr-2.png"],
       date: "2026",
       featured: true
     },
@@ -120,6 +121,12 @@ export const RESUME = {
       links: {
         github: "https://github.com/tcasaniv/usrp-manager",
       },
+      mainImage: "/images/projects/usrp-manager-1.png",
+      gallery: [
+        "/images/projects/usrp-manager-2.png",
+        "/images/projects/usrp-manager-3.png",
+        "/images/projects/usrp-manager-4.png",
+      ],
       date: "2026",
       featured: true
     },
@@ -158,9 +165,11 @@ export const RESUME = {
         website: "https://tcasaniv.github.io/Curriculum-Planner-Pro/",
         github: "https://github.com/tcasaniv/Curriculum-Planner-Pro"
       },
-      mainImage: "/images/projects/curriculum-planner-pro.jpeg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
-      gallery: [],
+      mainImage: "/images/projects/curriculum-planner-pro-1.png",
+      gallery: [
+        "/images/projects/curriculum-planner-pro-2.png",
+        "/images/projects/curriculum-planner-pro-3.png",
+      ],
       date: "2026",
       featured: true
     },
@@ -172,6 +181,14 @@ export const RESUME = {
       links: {
         github: "https://github.com/tcasaniv/APT-Tx-cli",
       },
+      mainImage: "/images/projects/apt-tx-cli-1.png",
+      gallery: [
+        "/images/projects/apt-tx-cli-2.png",
+        "/images/projects/apt-tx-cli-3.png",
+        "/images/projects/apt-tx-cli-4.png",
+        "/images/projects/apt-tx-cli-5.png",
+        "/images/projects/apt-tx-cli-6.png",
+      ],
       date: "2026",
       featured: false
     },
@@ -184,8 +201,7 @@ export const RESUME = {
          website: "https://tcasaniv.github.io/generador-de-horarios/",
          github: "https://github.com/tcasaniv/generador-de-horarios"
       },
-      // mainImage: "/images/projects/Placeholder.svg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
+      mainImage: "/images/projects/generador-horarios-1.png",
       date: "2025",
       featured: false
     },
@@ -198,9 +214,7 @@ export const RESUME = {
         website: "https://tcasaniv.github.io/make-a-session-please/",
         github: "https://github.com/tcasaniv/make-a-session-please"
       },
-      mainImage: "/images/projects/make-a-session-please.jpeg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
-      gallery: [],
+      mainImage: "/images/projects/make-a-session-please-1.jpg",
       date: "2025",
       featured: false
     },
@@ -228,10 +242,31 @@ export const RESUME = {
         website: "https://tcasaniv.github.io/diff-my-image-web/",
         github: "https://github.com/tcasaniv/Diff-my-image"
       },
-      // mainImage: "/images/projects/Placeholder.svg",
-      // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
-      gallery: [],
+      mainImage: "/images/projects/diff-my-image-1.png",
+      gallery: [
+        "/images/projects/diff-my-image-2.png",
+        "/images/projects/diff-my-image-3.png",
+        "/images/projects/diff-my-image-4.png",
+      ],
       date: "2025",
+      featured: false
+    },
+    {
+      title: "signal-instrument — Instrumento Virtual de Análisis de Señales",
+      slug: "signal-instrument",
+      description: "Instrumento virtual en Rust para visualizar y analizar señales digitalizadas, tanto en streaming desde SDR o red como desde archivos. Ofrece un widget integrable en egui/eframe, un núcleo DSP sin interfaz y una aplicación independiente.",
+      technologies: "Rust, egui, eframe, DSP, SDR",
+      links: {
+        website: "https://crates.io/crates/signal-instrument",
+        github: "https://github.com/tcasaniv/signal-instrument-rs",
+      },
+      mainImage: "/images/projects/signal-instrument-1.png",
+      gallery: [
+        "/images/projects/signal-instrument-2.png",
+        "/images/projects/signal-instrument-3.png",
+        "/images/projects/signal-instrument-4.png",
+      ],
+      date: "2026",
       featured: false
     },
     {
