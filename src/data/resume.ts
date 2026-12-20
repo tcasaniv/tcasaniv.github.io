@@ -151,6 +151,13 @@ export const RESUME = {
         website: "https://labs.telecounsa.com/",
         github: "https://github.com/EPIT-UNSA/EPIT-Labs",
       },
+      mainImage: "/images/projects/epit-labs-1.png",
+      gallery: [
+        "/images/projects/epit-labs-2.png",
+        "/images/projects/epit-labs-3.png",
+        "/images/projects/epit-labs-4.png",
+        "/images/projects/epit-labs-5.png",
+      ],
       featured: true
     },
     {
