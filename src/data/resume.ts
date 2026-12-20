@@ -150,6 +150,12 @@ export const RESUME = {
       links: {
         website: "https://tcasaniv.github.io/apt-tx-web/",
         github: "https://github.com/tcasaniv/APT-Tx",
+        customLinks: [
+          {
+            text: "Consultar tesis",
+            url: "https://hdl.handle.net/20.500.12773/23911",
+          },
+        ],
       },
       mainImage: "/images/projects/apt-tx.jpeg",
       // gallery: ["/images/projects/Placeholder.svg", "/images/projects/Placeholder.svg"],
@@ -170,7 +176,7 @@ export const RESUME = {
         "/images/projects/curriculum-planner-pro-2.png",
         "/images/projects/curriculum-planner-pro-3.png",
       ],
-      date: "2026",
+      date: "2024",
       featured: true
     },
     {
@@ -189,7 +195,7 @@ export const RESUME = {
         "/images/projects/apt-tx-cli-5.png",
         "/images/projects/apt-tx-cli-6.png",
       ],
-      date: "2026",
+      date: "2025",
       featured: false
     },
     {
