@@ -143,6 +143,17 @@ export const RESUME = {
       featured: true
     },
     {
+      title: "EPIT Labs — Gestión de Laboratorios de Telecomunicaciones",
+      slug: "epit-labs",
+      description: "Plataforma web para organizar y gestionar los laboratorios de la Escuela Profesional de Ingeniería en Telecomunicaciones, con documentos, equipos, software, hojas de vida y mantenimientos.",
+      technologies: "Web, Gestión Documental, Gestión de Equipos, Mantenimiento",
+      links: {
+        website: "https://labs.telecounsa.com/",
+        github: "https://github.com/EPIT-UNSA/EPIT-Labs",
+      },
+      featured: true
+    },
+    {
       title: "Tesis: Sistema de Transmisión de Imágenes APT con SDR (APT-Tx)",
       slug: "sistema-transmision-imagenes-apt-sdr",
       description: "Diseño e implementación de un software que simula pases de satélites meteorológicos NOAA. El sistema toma dos imágenes, las codifica al formato estándar APT (Automatic Picture Transmission), modula la señal de audio resultante en FM usando GNU Radio y la transmite a través de un dispositivo SDR (hackRF, bladeRF, USRP).",
