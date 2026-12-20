@@ -1,14 +1,15 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { type CollectionEntry } from "astro:content";
-import type { GetStaticPaths, Page } from "astro";
+import type { CollectionEntry } from "astro:content";
+import type { GetStaticPaths, GetStaticPathsOptions, Page } from "../../../node_modules/astro/dist/index";
+
 import PostList from "../../components/PostList.astro";
 import { PAGINATION_POSTS_PER_PAGE } from "../../consts";
 import { getPublishedBlogPosts } from "../../lib/blog";
 
 export const prerender = true;
 
-export const getStaticPaths: GetStaticPaths = async ({ paginate }) => {
+export const getStaticPaths: GetStaticPaths = async ({ paginate }: GetStaticPathsOptions) => {
   const posts = await getPublishedBlogPosts();
 
   return paginate(posts, {
