@@ -195,6 +195,78 @@ export const RESUME = {
       featured: true
     },
     {
+      title: "Recepción y Decodificación NOAA con RTL-SDR, SDR# y SatDump",
+      slug: "recepcion-satelites-noaa-rtl-sdr",
+      description: "Captura de transmisiones NOAA APT con RTL-SDR y SDR#, seguida de decodificación y postprocesamiento con NOAA-APT-Decoder y SatDump.",
+      technologies: "RTL-SDR, SDR#, Gpredict, NOAA APT, NOAA-APT-Decoder, SatDump",
+      links: {
+        customLinks: [
+          { text: "SDR#", url: "https://airspy.com/download/" },
+          { text: "SatDump", url: "https://github.com/SatDump/SatDump" },
+        ],
+      },
+      mainImage: "/images/projects/noaa-sdrsharp-reception.webp",
+      gallery: [
+        "/images/projects/noaa-apt-decoded.webp",
+        "/images/projects/noaa-noaaapt-decoder.webp",
+      ],
+      date: "2023",
+      featured: true
+    },
+    {
+      title: "Diseño y Construcción de una Antena Dipolo en V para NOAA",
+      slug: "antena-dipolo-v-noaa",
+      description: "Diseño, simulación, construcción y caracterización de una antena dipolo en V con apertura de 120°, optimizada para recibir transmisiones NOAA alrededor de 137.5 MHz.",
+      technologies: "Ansys HFSS, Antenas, VNA ZNL6, LiteVNA, SDR",
+      mainImage: "/images/projects/noaa-v-dipole-prototype.webp",
+      gallery: [
+        "/images/projects/noaa-v-dipole-hfss-gain-3d.webp",
+        "/images/projects/noaa-v-dipole-construction.webp",
+        "/images/projects/noaa-v-dipole-installation.webp",
+        "/images/projects/noaa-v-dipole-vna-measurement.webp",
+        "/images/projects/noaa-v-dipole-measured-s11.webp",
+      ],
+      date: "2023",
+      featured: false
+    },
+    {
+      title: "Recepción en Vivo de Satélites NOAA con SDRangel",
+      slug: "recepcion-noaa-sdrangel-live",
+      description: "Prueba de recepción y decodificación APT en tiempo real con SDRangel, incluyendo seguimiento de satélites y ajuste Doppler.",
+      technologies: "SDRangel, RTL-SDR, NOAA APT, Ajuste Doppler, Decodificación en vivo",
+      links: {
+        customLinks: [
+          { text: "SDRangel", url: "https://github.com/f4exb/sdrangel" },
+        ],
+      },
+      mainImage: "/images/projects/noaa-sdrangel-live.webp",
+      gallery: [
+        "/images/projects/noaa-sdrangel-apt-demodulator.webp",
+        "/images/projects/noaa-sdrangel-receiver-panel.webp",
+      ],
+      date: "2023",
+      featured: false
+    },
+    {
+      title: "Estación Automatizada de Recepción NOAA con Raspberry Pi y SATNOGS",
+      slug: "automatizacion-noaa-raspberry-pi-satnogs",
+      description: "Configuración de una estación con Raspberry Pi 3B+, RTL-SDR y SATNOGS para programar y automatizar la recepción de pases de satélites NOAA.",
+      technologies: "Raspberry Pi 3B+, RTL-SDR V4, SATNOGS, LNA, SatDump",
+      links: {
+        customLinks: [
+          { text: "SATNOGS", url: "https://satnogs.org/" },
+        ],
+      },
+      mainImage: "/images/projects/noaa-satnogs-schedule.webp",
+      gallery: [
+        "/images/projects/noaa-satnogs-waterfall.webp",
+        "/images/projects/noaa-satnogs-pi-rtl-sdr-hardware.webp",
+        "/images/projects/noaa-satnogs-future-passes.webp",
+      ],
+      date: "2023",
+      featured: false
+    },
+    {
       title: "Planificador de Planes de Estudio",
       slug: "planificador-planes-estudio",
       description: "Herramienta web para la visualización y gestión de planes de estudio universitarios. Utilizada para organizar los planes de estudio y sumillas del Programa de Estudios 2025 de Ingeniería en Telecomunicaciones (UNSA) y de Ingeniería Biomédica (UNSA). Genera la malla curricular en diagrama de flujo, muestra sumillas, créditos y pre-requisitos.",
