@@ -33,6 +33,8 @@ Se recibieron señales de NOAA 15, NOAA 18 y NOAA 19, y se generaron imágenes r
 
 En una sesión concreta, SDR# quedó sintonizado en 137,913208 MHz y mostró una lectura de SNR de 35,6 dB. También se recibió un pase de NOAA 18 el 19 de enero de 2024, entre las 10:15 y las 10:29; la imagen se procesó a las 10:40. El desarrollo del proyecto comenzó en 2023 y las pruebas continuaron durante la etapa de procesamiento y validación.
 
+![Detalle de SDR# durante un pase NOAA 18, con la sintonía y el SNR de 35,6 dB](/images/projects/noaa-sdrsharp-signal-detail.webp)
+
 ![Imagen APT reconstruida a partir de una recepción](/images/projects/noaa-apt-decoded.webp)
 
 ![Otra reconstrucción APT obtenida durante las pruebas de recepción](/images/projects/noaa-apt-decoded-additional.webp)
@@ -56,6 +58,10 @@ Otras salidas de SatDump permiten comparar paletas y capas cartográficas aplica
 ![Imagen satelital con una capa cartográfica de referencia](/images/projects/noaa-satdump-map-product.webp)
 
 ![Otra vista de la cobertura nubosa generada durante el postprocesamiento](/images/projects/noaa-satdump-cloud-product.webp)
+
+![Cobertura nubosa del pase NOAA 18 del 19 de enero de 2024, con artefactos visibles de recepción](/images/projects/noaa-apt-noaa18-cloud-product.webp)
+
+![Producto de SatDump con topónimos y referencias geográficas superpuestos](/images/projects/noaa-satdump-geographic-labels.webp)
 
 ## Qué aporta el flujo manual
 

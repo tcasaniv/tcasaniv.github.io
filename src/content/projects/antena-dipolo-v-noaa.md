@@ -17,6 +17,8 @@ Para un dipolo de media onda, la longitud total teórica sería aproximadamente 
 
 La geometría se modeló en Ansys HFSS alrededor de 137,5 MHz para estudiar tanto la adaptación de impedancia como el patrón de radiación. En la simulación, S11 alcanza −43,12 dB en 137,5 MHz y la ROE/VSWR es 1,01. El gráfico de impedancia sitúa la parte resistiva cerca de 50 Ω y la reactiva en −0,37 Ω; el resultado puede expresarse como una impedancia de entrada aproximada de 50 − j0,37 Ω.
 
+![Geometría en V representada dentro del espacio de simulación](/images/projects/noaa-v-dipole-hfss-geometry.webp)
+
 ![S11 simulado en HFSS: mínimo de −43,12 dB a 137,5 MHz](/images/projects/noaa-v-dipole-hfss-s11.webp)
 
 ![Impedancia de entrada simulada alrededor de 137,5 MHz](/images/projects/noaa-v-dipole-hfss-impedance.webp)
@@ -25,7 +27,9 @@ Estos parámetros describen el modelo y su adaptación en la frecuencia objetivo
 
 ![Vista tridimensional de la ganancia total simulada](/images/projects/noaa-v-dipole-hfss-gain-3d.webp)
 
-![Corte angular de ganancia de la simulación HFSS a 137,5 MHz](/images/projects/noaa-v-dipole-hfss-elevation-pattern.webp)
+![Corte de ganancia HFSS en Phi = 0° a 137,5 MHz](/images/projects/noaa-v-dipole-hfss-elevation-pattern.webp)
+
+![Corte de ganancia HFSS en Theta = 90° a 137,5 MHz](/images/projects/noaa-v-dipole-hfss-theta-pattern.webp)
 
 ### Visualización complementaria en 4NEC2
 
@@ -35,7 +39,21 @@ El patrón también se visualizó con el modelo `DipoloV.out` en 4NEC2 a 138 MHz
 
 ![Patrones de radiación en los planos horizontal y vertical a 138 MHz](/images/projects/noaa-v-dipole-4nec2-plane-patterns.webp)
 
-La altura sobre el suelo fue otra variable estudiada. La comparación de patrones a distintas alturas mostró que, al elevar la antena, pueden aparecer lóbulos más marcados y direcciones con menor recepción. Para la instalación se eligió como referencia una altura cercana a un cuarto de longitud de onda, aproximadamente 54,5 cm a 137,5 MHz, buscando un patrón más uniforme en elevación. Es una conclusión de ese modelo y montaje, no una regla independiente del terreno.
+![Vista tridimensional adicional del patrón y la geometría DipoloV a 138 MHz](/images/projects/noaa-v-dipole-4nec2-138mhz-pattern-detail.webp)
+
+### Comparación exploratoria de altura sobre el suelo
+
+El trabajo presenta cuatro escenarios como alturas de un cuarto, media, una y dos longitudes de onda sobre el suelo. Incluyo las capturas correspondientes para que se vea la comparación que se hizo. Hay una limitación importante: las ventanas de 4NEC2 muestran frecuencias de 0,545, 1,08, 2,16 y 4,32 MHz, respectivamente, todas alejadas de la banda NOAA y distintas entre sí. Por eso estas imágenes documentan una exploración cualitativa; no son una comparación controlada que permita validar el patrón a 137,5 MHz ni aislar únicamente el efecto de la altura.
+
+![Caso identificado como altura de un cuarto de longitud de onda; la captura muestra 0,545 MHz](/images/projects/noaa-v-dipole-height-quarter-wave.webp)
+
+![Caso identificado como altura de media longitud de onda; la captura muestra 1,08 MHz](/images/projects/noaa-v-dipole-height-half-wave.webp)
+
+![Caso identificado como altura de una longitud de onda; la captura muestra 2,16 MHz](/images/projects/noaa-v-dipole-height-one-wave.webp)
+
+![Caso identificado como altura de dos longitudes de onda; la captura muestra 4,32 MHz](/images/projects/noaa-v-dipole-height-two-wave.webp)
+
+La altura de referencia anotada para la instalación fue cercana a un cuarto de longitud de onda, unos 54,5 cm a 137,5 MHz. Esa elección queda como decisión de diseño del montaje; las capturas anteriores, por sus frecuencias, no constituyen su validación electromagnética en banda NOAA.
 
 ## Fabricación de prototipos
 
@@ -69,7 +87,9 @@ Otra evaluación a 137 MHz presenta S11 de 0,033 con una fase de −84° y una i
 
 Para estudiar el patrón práctico se utilizó además el módulo Antennas Lab. El equipo genera una señal con su VNA, transmite hacia una antena de referencia y registra la potencia mientras un rotor cambia el ángulo. Esto produce curvas polares y cartesianas que se pueden contrastar con la simulación, aunque no equivalen a una medición en cámara anecoica.
 
-![Medición del patrón de radiación con Antennas Lab](/images/projects/noaa-v-dipole-radiation-pattern.webp)
+![Sala de laboratorio preparada con antenas de prueba, monitor y equipo de medición](/images/projects/noaa-v-dipole-radiation-pattern.webp)
+
+![Curvas polares y cartesianas registradas por Antennas Lab durante el giro del rotor](/images/projects/noaa-v-dipole-antennas-lab-measurement.webp)
 
 La comparación de Antennas Lab presentó diferencias entre curvas, atribuibles al movimiento del cable durante la prueba, las reflexiones e interferencias del entorno y la ausencia de una cámara anecoica. Por ello, esos diagramas sirven para observar tendencias del prototipo, pero no para afirmar un patrón ideal sin incertidumbre.
 

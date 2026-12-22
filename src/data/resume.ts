@@ -235,8 +235,8 @@ export const RESUME = {
     {
       title: "Estación Automatizada de Recepción NOAA con Raspberry Pi y SATNOGS",
       slug: "automatizacion-noaa-raspberry-pi-satnogs",
-      description: "Configuración de una estación con Raspberry Pi 3B+, RTL-SDR y SATNOGS para programar y automatizar la recepción de pases de satélites NOAA.",
-      technologies: "Raspberry Pi 3B+, RTL-SDR V4, SATNOGS, LNA, SatDump",
+      description: "Preparación de Raspberry Pi 3B+, pruebas remotas del RTL-SDR por rtl_tcp y vinculación del cliente SATNOGS con la estación web para automatizar pases NOAA.",
+      technologies: "Raspberry Pi 3B+, Linux, RTL-SDR V4, rtl_tcp, GQRX, SDR++, Gpredict, SATNOGS, LNA, SatDump",
       links: {
         customLinks: [
           { text: "SATNOGS", url: "https://satnogs.org/" },

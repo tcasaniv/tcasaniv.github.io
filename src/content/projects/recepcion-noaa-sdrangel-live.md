@@ -19,7 +19,7 @@ La captura de trabajo muestra SDRangel 7.15.1 en Ubuntu 22.04, con la fuente RTL
 
 ![Vista integrada del RTL-SDR y el demodulador APT durante la recepción](/images/projects/noaa-sdrangel-live-demodulator-crop.webp)
 
-![Canales Near-IR y Mid-IR de NOAA 19 mostrados en paralelo en SDRangel](/images/projects/noaa-sdrangel-noaa19-dual-channel.webp)
+![Canales Near-IR (0.725-1.0 um) y Thermal-IR (10.3-11.3 um) de NOAA 19 mostrados en SDRangel](/images/projects/noaa-sdrangel-noaa19-dual-channel.webp)
 
 El panel del complemento permite observar la señal y la imagen en el mismo entorno. La captura muestra salidas Near-IR y Thermal-IR, además de los controles de banda y desviación que afectan la demodulación. Mantener estos parámetros visibles ayudó a vincular la calidad de la señal con los ajustes del receptor y el resultado de imagen.
 
