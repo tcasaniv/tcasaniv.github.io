@@ -48,4 +48,13 @@ const categorie = defineCollection({
   }),
 });
 
-export const collections = { blog, author, categorie };
+const projects = defineCollection({
+  loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/projects" }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    pdf: z.string().optional(),
+  }),
+});
+
+export const collections = { blog, author, categorie, projects };
