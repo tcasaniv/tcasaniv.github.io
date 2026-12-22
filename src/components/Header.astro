@@ -10,8 +10,9 @@ const hasBlogPosts = blogPosts.length > 0;
 
 <header class="site-header bg-[var(--bg-header)] text-[var(--text-header)] py-4 shadow-md sticky top-0 z-50">
   <div class="container-custom flex flex-wrap items-center justify-between">
-    <a href="/" class="text-xl font-bold no-underline text-white hover:text-gray-300">
-      {SITE_TITLE}
+    <a href="/" class="flex items-center gap-2 text-base font-bold no-underline text-white hover:text-gray-300 sm:text-xl">
+      <img src="/favicon.svg" alt="" aria-hidden="true" class="h-8 w-8 shrink-0 rounded-lg" />
+      <span>{SITE_TITLE}</span>
     </a>
 
     <nav class="flex items-center gap-4 mt-2 sm:mt-0">
