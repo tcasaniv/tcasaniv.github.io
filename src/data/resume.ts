@@ -206,10 +206,6 @@ export const RESUME = {
         ],
       },
       mainImage: "/images/projects/noaa-sdrsharp-reception.webp",
-      gallery: [
-        "/images/projects/noaa-apt-decoded.webp",
-        "/images/projects/noaa-noaaapt-decoder.webp",
-      ],
       date: "2023",
       featured: true
     },
@@ -217,15 +213,8 @@ export const RESUME = {
       title: "Diseño y Construcción de una Antena Dipolo en V para NOAA",
       slug: "antena-dipolo-v-noaa",
       description: "Diseño, simulación, construcción y caracterización de una antena dipolo en V con apertura de 120°, optimizada para recibir transmisiones NOAA alrededor de 137.5 MHz.",
-      technologies: "Ansys HFSS, Antenas, VNA ZNL6, LiteVNA, SDR",
+      technologies: "Ansys HFSS, 4NEC2, Antenas, VNA ZNL6, LiteVNA, SDR",
       mainImage: "/images/projects/noaa-v-dipole-prototype.webp",
-      gallery: [
-        "/images/projects/noaa-v-dipole-hfss-gain-3d.webp",
-        "/images/projects/noaa-v-dipole-construction.webp",
-        "/images/projects/noaa-v-dipole-installation.webp",
-        "/images/projects/noaa-v-dipole-vna-measurement.webp",
-        "/images/projects/noaa-v-dipole-measured-s11.webp",
-      ],
       date: "2023",
       featured: false
     },
@@ -240,10 +229,6 @@ export const RESUME = {
         ],
       },
       mainImage: "/images/projects/noaa-sdrangel-live.webp",
-      gallery: [
-        "/images/projects/noaa-sdrangel-apt-demodulator.webp",
-        "/images/projects/noaa-sdrangel-receiver-panel.webp",
-      ],
       date: "2023",
       featured: false
     },
@@ -257,12 +242,7 @@ export const RESUME = {
           { text: "SATNOGS", url: "https://satnogs.org/" },
         ],
       },
-      mainImage: "/images/projects/noaa-satnogs-schedule.webp",
-      gallery: [
-        "/images/projects/noaa-satnogs-waterfall.webp",
-        "/images/projects/noaa-satnogs-pi-rtl-sdr-hardware.webp",
-        "/images/projects/noaa-satnogs-future-passes.webp",
-      ],
+      mainImage: "/images/projects/noaa-satnogs-pi-rtl-sdr-hardware.webp",
       date: "2023",
       featured: false
     },
